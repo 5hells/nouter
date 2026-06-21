@@ -1,0 +1,26 @@
+[package]
+name = "nouter"
+version = "0.1.0"
+edition = "2024"
+publish = ["kellnr"]
+
+[dependencies]
+nouter-macros = { path = "macros" }
+axum = { version = "0.7", features = ["ws", "multipart"] }
+tower = "0.5"
+tower-layer = "0.3"
+tower-http = { version = "0.5", features = ["cors", "compression-gzip", "fs", "trace", "timeout"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal", "sync"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+validator = { version = "0.20", features = ["derive"] }
+http = "1.0"
+async-trait = "0.1"
+thiserror = "2.0"
+uuid = { version = "1.0", features = ["v4"] }
+tracing = "0.1"
+anyhow = "1.0"
+pin-project = "1.0"
+futures = "0.3"
+jsonschema = "0.46.5"
+chrono = "0.4.44"
